@@ -40,7 +40,7 @@ Vzhľadom na malý rozsah zákona sú prvá a druhá časť spojené do jednej k
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; poznámky pod čiarou sú uvedené tak, ako ich obsahuje zdroj. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady v komentári sú fiktívne.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; poznámky pod čiarou sú uvedené tak, ako ich obsahuje zdroj. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára. Príklady v komentári sú fiktívne.
 
 ## Licencia
 

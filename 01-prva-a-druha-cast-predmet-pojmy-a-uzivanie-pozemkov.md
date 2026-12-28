@@ -28,6 +28,11 @@ Odsek 1 písm. b) zavádza legislatívne skratky „vlastníci“ a „konanie�
 
 Odsek 2 vylučuje z pôsobnosti zákona vyporiadanie vlastníctva k pozemkom, ku ktorým bolo zriadené právo osobného užívania; poznámka [2] odkazuje na § 872 ods. 1 až 4 Občianskeho zákonníka. Ide o pozemky, pri ktorých sa vlastnícke pomery riešia transformáciou tohto práva podľa Občianskeho zákonníka, a nie postupom podľa tretej časti. Vylúčenie sa výslovne týka len vyporiadania vlastníctva, nie nájomného vzťahu podľa § 3; v praxi však pri pozemku s pôvodným právom osobného užívania spravidla chýba predpoklad nájmu, pretože užívateľ nie je v pozícii nájomcu cudzieho pozemku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžr/126/2012](https://obcan.justice.sk/content/public/item/6b7b5aa5-efa8-4498-9525-f84c02f98f09) — 16. 7. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-126-2012.md)
+  > „Odpoveď na samotnú otázku intertemporálneho (t.j. časového) vplyvu na vymedzenie pojmu užívateľ je nutné hľadať v úmyslu zákonodarcu (teleologický výklad), s ktorým pristúpil k prijatiu zák. č. 64/1997 Z.z. Z ustanovenia § 1 ods. 1 zák. č. 64/1997 Z.z. jednoznačne vyplýva úmysel (zámer) zákonodarcu vyriešiť spornú otázku vlastníctva, ktorá vznikla po roku 1989 … medzi vlastníkmi pozemkov v zriadených záhradkových osadách na jednej strane a ich nájomcami, resp. užívateľmi na strane druhej.“
+
 ### § 2 — Základné pojmy
 
 **Znenie predpisu:**
@@ -57,6 +62,13 @@ Odsek 1 definuje zriadenú záhradkovú osadu kumulatívne viacerými znakmi. Mu
 Odsek 2 vymedzuje užívateľa. Zákon pod jednu legislatívnu skratku „užívateľ“ zahŕňa nájomcu (poznámka [3] odkazuje na § 22 ods. 3 zákona č. 229/1991 Zb.) aj užívateľa (poznámka [4] odkazuje na § 29 zákona Slovenskej národnej rady č. 330/1991 Zb.). Užívateľom je len člen záhradkárskej organizácie, ktorý na základe zmluvy so záhradkárskou organizáciou, poľnohospodárskou alebo inou organizáciou pozemky obhospodaruje. Súčasťou definície je aj užívanie pozemkov, ktoré slúžia všetkým členom — prístupových ciest, spoločných hygienických, rekreačných a iných prevádzkových zariadení. Pre ne zákon zavádza pojem „spoločný pozemok“, ktorý má význam pri výpovedi (§ 3 ods. 2 a 4), pri začatí konania (§ 7 ods. 1) i v projekte (§ 12 ods. 1 písm. a) tretí bod).
 
 Príklad: Záhradkár, ktorý od roku 1985 obhospodaruje parcelu v osade zriadenej na pozemku družstva na základe zmluvy s miestnou organizáciou zväzu záhradkárov, je užívateľom; osoba, ktorá parcelu len faktickým spôsobom obhospodaruje bez členstva a zmluvného titulu, užívateľom v zmysle zákona nie je.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžr/86/2016](https://obcan.justice.sk/content/public/item/61900ffe-46e2-4017-b1ef-00e80b6dc678) — 28. 3. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžr-86-2016.md)
+  > „Najvyšší súd SR zdôrazňuje, že za zriadenú záhradkovú osadu možno považovať takú osadu, ktorá bola v zmysle § 2 ods. 1 zákona č. 64/1997 Z.z. zriadená do 24. júna 1991 na pozemkoch, ku ktorým bola uzavretá zmluva o dočasnom užívaní pozemku (tzv. „veľká zmluva“) medzi záhradkárskou organizáciou, alebo jej členom a poľnohospodárskou organizáciou alebo inou organizáciou, ktorá k pozemku mala niektoré z práv tam taxatívne vymedzených. Okrem podmienky zriadenia záhradkovej osady do 24.06.1991 je tu aj podmienka existencie veľkej zmluvy uzavretej spôsobom a za podmienok vyplývajúcich z vtedy platných a účinných právnych predpisov.“
+  >
+  > „Z hľadiska posudzovania existencie tzv. „zriadenej záhradkovej osady“ tak, ako ju má na zreteli ustanovenie § 2 ods. 1 zákona č. 64/1997 Z.z., je však rozhodujúce, či vôbec došlo k právne relevantnému získaniu pozemkov na záhradkárske účely.“
 
 #### DRUHÁ ČASŤ — UŽÍVANIE POZEMKOV V ZRIADENÝCH ZÁHRADKOVÝCH OSADÁCH
 
@@ -105,6 +117,11 @@ Odseky 3 a 4 ukladajú vlastníkovi, ktorý nájom vypovie, povinnosť poskytnú
 Odsek 5 viaže výpoveď časovo. Vypovedať možno len do začatia konania podľa § 7 a len k 1. októbru bežného roku; výpovedná lehota je jednoročná. Jej koniec sa však posúva — nemôže uplynúť pred poskytnutím náhrady podľa ods. 3 a 4, ani pred dňom, keď by užívateľovi zanikol nájom podľa § 22 ods. 3 zákona č. 229/1991 Zb. Výkladovú otázku vyvoláva skutočnosť, že Čl. II tohto zákona uvedený § 22 ods. 3 vypustil; táto časť obmedzenia sa preto v praxi uplatní len vtedy, ak by sa k nej dalo priradiť konkrétne určený deň zániku nájmu. Rozhodujúcim obmedzením tak zostáva poskytnutie náhrady. Ďalšou otázkou je, ako vykladať podmienku „do začatia konania“ po uplynutí lehoty na podávanie návrhov podľa § 18 ods. 7: ak sa konanie v danej osade nezačalo, nové konanie už začať nemožno a výpoveď z dôvodov podľa ods. 2 zostáva naďalej prípustná.
 
 Príklad: Užívateľ si bez rozhodnutia o stavebnom zámere alebo ohlásenia postaví na záhradke murovanú chatu. Vlastník, ktorému patrí väčšina užívanej plochy, môže nájom vypovedať k 1. októbru; nájom však neskončí skôr, ako vlastník zaplatí náhradu za stavby, porasty a podiel na spoločných zariadeniach.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžrk/12/2018](https://www.nsud.sk/data/att/606/509832.62ef8e.pdf) — 25. 8. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžrk-12-2018.md)
+  > „Na veci nič nemení ani argumentácia sťažovateľov, že so záhradkovou osadou nikdy neuzavreli nájomnú zmluvu, nakoľko v zmysle § 3 ods. 1 zák. č. 64/1997 Z.z. v prípade, ak medzi vlastníkom a užívateľom nebola uzavretá nájomná zmluva podľa Nariadenia vlády Slovenskej republiky č. 208/1994 Z.z., vznikne medzi nimi dňom nadobudnutia účinnosti zák. č. 64/1997 Z.z. nájomný vzťah. Z obsahu administratívneho ani súdneho spisu pritom nevyplýva dôkaz, vylučujúci vznik nájomného vzťahu medzi užívateľmi a vlastníkmi predmetných pozemkov, ani ďalšie skutočnosti nasvedčujúce, že by ku dňu podania návrhu užívateľov pozemkov na začatie konania podľa § 7 zákona č. 64/1997 Z.z., došlo k zániku nájomného vzťahu.“
 
 ### § 4
 

@@ -22,6 +22,11 @@ Ustanovenie vymedzuje okruh účastníkov konania o vyporiadaní vlastníctva ta
 
 Výpočet účastníkov je osobitnou úpravou vo vzťahu k všeobecným predpisom o správnom konaní, ktoré sa použijú len subsidiárne (§ 18 ods. 2). Iné osoby, napríklad nájomcovia ostatných pozemkov mimo osady alebo obec, nie sú účastníkmi len preto, že sa ich výsledok konania nepriamo dotýka. Účastníctvo má praktické dôsledky najmä pre doručovanie výpisov a možnosť podávať námietky (§ 8 ods. 3, § 13 ods. 1).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžr/40/2013](https://obcan.justice.sk/content/public/item/4f2ef539-5c28-4884-b372-d47137a7aca7) — 10. 6. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-40-2013.md)
+  > „Odvolací súd aj s poukazom na hore citovaný názor zdôrazňuje, že za užívateľa pozemkov v zriadenej záhradkovej osade tak, ako má tento pojem na zreteli ustanovenie § 2 ods. 2 zákona č. 64/1997 Z. z., sa považuje člen záhradkárskej organizácie v zriadenej záhradkovej osade. Keďže vzhľadom na vyššie uvedené v danej veci nemožno považovať záhradkovú osadu za legálne zriadenú, pretože nebol dodržaný celý, v tom čase zákonom vyžadovaný, postup na jej riadne zriadenie, nemožno v tomto prípade ani členov žalobcu považovať za „užívateľov", zákonite teda nemôžu byť ani oni, ani ZO SZZ Dúbravčice účastníkmi konania podľa § 6 písm. a/ a b/ zákona č. 64/1997 Z. z. a nemôžu podať kvalifikovaný návrh na začatie konania podľa § 7 ods. 1 zákona č. 64/1997 Z. z.“
+
 ### § 7 — Začatie konania
 
 **Znenie predpisu:**
@@ -53,6 +58,13 @@ Odsek 4 upravuje oznámenie začatia konania verejnou vyhláškou (poznámka [12
 Odsek 5 ukladá obvodnému pozemkovému úradu vyzvať Slovenský pozemkový fond, aby v primeranej lehote navrhol náhradné pozemky v tom istom okrese, kde leží prevažná časť pôvodných pozemkov, spolu so znaleckým posudkom o ich hodnote. Fond pritom prihliada na potreby prevodu pozemkov ako náhrad podľa osobitného predpisu (poznámka [14]). Návrh fondu je podkladom pre výzvu vlastníkom podľa § 10 ods. 1.
 
 Príklad: V osade je 40 užívateľov. Návrh podá 22 z nich, ktorí však spolu užívajú len 45 % plochy vrátane podielov na spoločných pozemkoch. Podmienka ods. 1 splnená nie je, pretože chýba väčšina podľa výmery.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžrk/12/2018](https://www.nsud.sk/data/att/606/509832.62ef8e.pdf) — 25. 8. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžrk-12-2018.md)
+  > „Uvedený sťažnostný bod kasačný súd považoval za nedôvodný nakoľko z obsahu administratívneho spisu mal za preukázané, že sťažovateľom (v zmysle pripojených dokladov o doručení) boli doručené návrhy kúpnych zmlúv. Vzhľadom na znenie ust. § 7 „alebo že vlastníci sa k návrhu kúpnej zmluvy nevyjadrili v lehote podľa odseku 2." (30 dní) pre podanie návrhu na začatie konania postačovala, okrem odmietnutia, aj absencia vyjadrenia k návrhom kúpnych zmlúv.“
+- *NSS SR* [2Sžrk/7/2020](https://obcan.justice.sk/content/public/item/995b0b02-6948-4fdd-a302-bfb6604e46e2) — 29. 11. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sžrk-7-2020.md)
+  > „Kasačný súd je presvedčený, že aj keď z administratívneho spisu nie je možné s určitosťou konštatovať, že návrh kúpnej zmluvy sa naozaj dostal do dispozičnej sféry sťažovateľky ešte pred začatím konania o vyporiadaní vlastníctva k pozemkom, tak táto skutočnosť nemá žiadny zásadný vplyv na zákonnosť konania pred správnymi orgánmi. Uvedené je tak z dôvodu, že jednak právo na podanie námietok proti úvodným podkladom konania bolo sťažovateľke zachované. Zároveň bola nepochybne naplnená aj materiálna podmienka oboznámenia sťažovateľky s návrhom kúpnej zmluvy, ako je uvedené v bode 30 odôvodnenia tohto rozsudku.“
 
 ### § 8 — Úvodné podklady
 
@@ -90,6 +102,15 @@ Mechanizmus vyjadruje rovnováhu záujmov: užívatelia môžu dosiahnuť nadobu
 
 Príklad: Vlastníci 60 % výmery osady oznámia úradu doručené návrhy kúpnych zmlúv na odkúpenie stavieb a porastov. Úrad konanie zastaví; užívatelia, ktorí ponuku neprijmú, naďalej užívajú pozemky na základe doterajšieho nájomného vzťahu (§ 3, § 5).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/2/2021](https://obcan.justice.sk/content/public/item/2ca6aee8-64f0-48e5-9dc9-ea5fb9c98510) — 15. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-2-2021.md)
+  > „Z jazykového výkladu § 9 ods. 1 zákona č. 64/1997 Z. z. „námietky podané“ má kasačný súd za to, že ide o procesnú lehotu, a teda v lehote 30 dní od doručenia výpisu z úvodných podkladov je potrebné námietky podať, avšak tie nemusia byť správnemu orgánu doručené v stanovej lehote, ale iba odovzdané orgánu, ktorý zabezpečuje doručovanie.“
+  >
+  > „Len samotná skutočnosť, že na námietky podané po lehote sa neprehliada, neodôvodňuje záver o hmotnoprávnej povahe lehoty, ako uzavrel krajský súd, ktorý navyše svoj záver nijako neodôvodnil.“
+- *NS SR* [6Sžrk/4/2019](https://obcan.justice.sk/content/public/item/2d1a8597-7ac7-4d9e-ac1a-f7ef65dc93b8) — 20. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžrk-4-2019.md)
+  > „Z uvedených ustanovení pre Najvyšší súd SR nevyplýva porušenie čl. 2 ods. 2 Ústavy Slovenskej republiky, ak by správny orgán pripustil v správnom konaní znalecký posudok od znalca, ktorého by do tohto konania neustanovil. Naopak, znalecký posudok predložený iným zadávateľom v správnom konaní má rovnakú relevanciu a výpovednú hodnotu ako znalecký posudok, ktorý vyhotovil znalec ustanovený správnym orgánom. Navyše z ustanovenia § 8 ods. 2 zák. č. 64/1997 Z.z. v citovanom znení, ktoré plní úlohu „ius specialis“ k úprave správneho poriadku, nevyplýva žiadny záver, že iba správny orgán je oprávnený zadať uvedenú úlohu znalcovi.“
+
 ### § 9 — Prerokovanie námietok
 
 **Znenie predpisu:**
@@ -111,6 +132,13 @@ Odsek 2 rieši situáciu, keď námietka smeruje proti vlastníctvu k pozemku. S
 Odsek 3 vylučuje odkladný účinok odvolania proti rozhodnutiu o námietkach. Ide o odchýlku od všeobecného pravidla správneho konania, ktorá slúži plynulosti postupu — konanie môže pokračovať, aj keď o odvolaní ešte nie je rozhodnuté. Ak by odvolací orgán rozhodnutie zmenil, bude potrebné úvodné podklady príslušne upraviť.
 
 Odsek 4 uzatvára túto fázu: po rozhodnutí o námietkach úrad rozhodnutím úvodné podklady schváli. Schválené úvodné podklady sa prikladajú k projektu (§ 12 ods. 3) a sú východiskom pre ďalší postup podľa § 10.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sžrk/7/2020](https://obcan.justice.sk/content/public/item/995b0b02-6948-4fdd-a302-bfb6604e46e2) — 29. 11. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sžrk-7-2020.md)
+  > „§ 9 ods. 1 zákona č. 64/1997 Z. z. ukladá správnemu orgánu, aby prerokoval námietky s vlastníkom pozemku a rozhodol o nich. Zo samotného znenia tohto zákonného ustanovenia zreteľne vyplýva skutočnosť, že o námietkach každého účastníka (vlastníka pozemku) sa koná a rozhoduje samostatne.“
+- *NS SR* [1Sžr/92/2014](https://obcan.justice.sk/content/public/item/f339cb48-a5d2-40df-becd-d827e3c9e27d) — 1. 12. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-92-2014.md)
+  > „Najvyšší súd poukazuje na správnu argumentáciu krajského súdu ohľadom aktuálnosti úvodných podkladov v danej veci, s ktorou sa Najvyšší súd stotožňuje. … Z uvedeného dôvodu nemuseli úvodné podklady zodpovedať skutočným vlastníckym vzťahom podľa katastra nehnuteľností, pretože ich schváleniu predchádza etapa prerokovania a schvaľovania námietok podľa § 9 ods. 1 zák. č. 64/1997 Z.z. Následne je tu povinnosť konať s tými, ktorí preukážu nadobudnutie vlastníctva k pozemkom v obvode záhradkovej osady bez toho, aby nariaďoval vyhotovenie nových úvodných podkladov.“
 
 #### Schválenie projektu pozemkových úprav
 
@@ -153,6 +181,13 @@ Odsek 3 obsahuje tri rozhodnutia úradu. Podľa písm. a) sa náhrada poskytne v
 Odsek 4 ukladá úradu zadať vypracovanie projektu (poznámka [22]); náklady znáša fond (§ 18 ods. 6).
 
 Príklad: Vlastník pozemku v osade na okraji mesta na výzvu nereaguje. Úrad rozhodne, že mu bude poskytnutá náhrada v peniazoch vo výške podľa registra pôvodného stavu; tá sa uvedie v zozname podľa § 12 ods. 1 písm. a) piateho bodu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/26/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 29. 10. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-26-2022.md)
+  > „Z uvedeného dôvodu sa kasačný súd nestotožňuje ani s názorom správneho súdu o vypracovaní dodatku k znaleckému posudku vo fáze, v ktorej sa rozhoduje o poskytovaní náhrady v peniazoch alebo formou náhradných pozemkov, pretože samotné ustanovenie § 10 zákona č. 64/1997 Z. z. prezumuje, že v tejto fáze sa rieši už len spôsob náhrady, a to v peniazoch alebo náhradnými pozemkami, zatiaľ čo výška náhrady v peniazoch, je ustálená. Uplatnením opačného výkladu by sa správny orgán musel vrátiť do počiatočnej fázy, čo však ako uviedol kasačný súd už vyššie, nie je vzhľadom na samostatnosť jednotlivých fáz konania, možné.“
+- *NS SR* [7Sžrk/2/2020](https://obcan.justice.sk/content/public/item/04e9a249-df31-4ae3-9816-74eb324ea58a) — 30. 6. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžrk-2-2020.md)
+  > „Konanie podľa záhradkového zákona má viacero samostatných etáp, v ktorých zákonodarca ustanovuje podmienky postupu a rozhodnutia a až na základe právoplatne ukončenej danej etapy začína konanie o ďalšej etape. V etape schválenia projektu postupom v zmysle ust. §§ 10 až 14 zákona č. 64/1997 Z. z. príslušný správny orgán v súčinnosti s účastníkmi konania zabezpečuje podklady pre spracovanie projektu, súčasťou ktorého sú podklady pre určenie náhrady za pozemky v záhradkovej osade.“
 
 ### § 12
 
@@ -228,6 +263,11 @@ Odseky 3 a 4 upravujú postup podľa toho, či boli námietky podané. Ak neboli
 
 Odsek 5 stanovuje, že rozhodnutie o schválení projektu sa oznamuje verejnou vyhláškou. Odsek 6 vylučuje proti nemu opravný prostriedok (poznámka [21] odkazuje na správny poriadok). Ochrana účastníkov sa tak sústreďuje do námietkového postupu; prípadné ďalšie prostriedky ochrany, napríklad súdne preskúmanie, sa riadia predpismi mimo tohto zákona. Dňom vydania rozhodnutia začína plynúť lehota na zaplatenie náhrady užívateľmi (§ 14 ods. 1).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Svk/23/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 30. 5. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Svk-23-2022.md)
+  > „Zatiaľ čo ustanovenie § 8 ods. 3 zákona č. 64/1997 Z.z. dáva vlastníkovi pozemku možnosť podať námietky voči úvodným podkladom v celosti, ustanovenie § 13 ods. 1 citovaného zákona dáva možnosť podať námietky výslovne iba voči údajom uvedeným v návrhu projektu. Inými slovami, zákonodarca limituje a zužuje okruh námietok, ktoré môže účastník konania podať v rámci tretej etapy konania, a to iba na správnosť údajov, ktoré boli prevzaté z úvodných podkladov. Prípadné námietky by tak mali slúžiť iba na korekciu nesprávne prevzatých údajov v dôsledku chyby v písaní alebo počítaní, alebo napríklad aj z dôvodu, že by konajúci orgán verejnej správy vedome alebo nevedome nevychádzal z právoplatného rozhodnutia o schválených úvodných podkladov.“
+
 ### § 14
 
 **Znenie predpisu:**
@@ -268,6 +308,12 @@ Odsek 3 obsahuje výnimku: vykonanie projektu sa nenariaďuje, ak sa náhrada po
 
 Príklad: Všetci vlastníci v osade súhlasili s peňažnou náhradou. Úrad nenariadi vytyčovanie náhradných pozemkov; nadobudnutie vlastníctva užívateľmi sa však aj tak musí premietnuť do katastra na základe rozhodnutia vydaného v konaní.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžr/76/2012](https://obcan.justice.sk/content/public/item/5370dd8f-9ad8-43eb-908c-6b26889fa821) — 13. 11. 2012, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Sžr-76-2012.md)
+  > „Ustanovenia § 15-17 zákon č. 64/1997 Z.z., upravujú dve etapy vykonania projektu pozemkových úprav. Obvodný pozemkový úrad v zmysle uvedených ustanovení vydáva 2 rôzne rozhodnutia, a to rozhodnutie o vykonaní projektu pozemkových úprav … a rozhodnutie o schválení vykonania projektu pozemkových úprav (§ 16 ods. 1 zákona č. 64/1997 Z.z.). Zmeny v katastri nehnuteľností sa vykonávajú až na základe rozhodnutia ktorým sa schváli vykonanie projektu. Až týmto rozhodnutím môžu byť žalobcovia na svojich právach dotknutí.“
+  *Poznámka:* Rozhodnutie bolo vydané v režime súdneho prieskumu podľa Občianskeho súdneho poriadku (pred účinnosťou Správneho súdneho poriadku).
+
 ### § 16
 
 **Znenie predpisu:**
@@ -287,6 +333,13 @@ Odsek 2 určuje dve povinné náležitosti. Podľa písm. a) úrad určí Sloven
 Zákon výslovne neupravuje, aké právne následky má uvedenie nezaplatených pozemkov v rozhodnutí. Zo systematiky (§ 14 ods. 1, § 17 ods. 1) však vyplýva, že účelom písm. b) je oddeliť pozemky, za ktoré bola náhrada uhradená, od tých, za ktoré nebola; nemožno predpokladať, že by vlastníctvo k pozemku prešlo na užívateľa, ktorý zaň neplnil. Zrozumiteľné vymedzenie týchto pozemkov v rozhodnutí je preto nevyhnutné pre právnu istotu vlastníkov i užívateľov aj pre katastrálny úrad.
 
 Príklad: Z 30 užívateľov dvaja nezaplatili v lehote určenej v projekte. Rozhodnutie o schválení vykonania projektu ich pozemky výslovne uvedie, takže vlastnícke pomery k nim treba posudzovať odlišne od pozemkov ostatných užívateľov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/25/2023](https://obcan.justice.sk/content/public/item/0c0f1515-38ad-4704-a2f5-51549f8d2a79) — 22. 5. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-25-2023.md)
+  > „Záhradkové pozemkové úpravy sú normatívne upravené zákonom č. 64/1997 Z. z. a ich podstatou je vykonať vyporiadanie vlastníctva k pozemkom v zriadených záhradkových osadách, ktoré spočíva v uskutočnení pozemkových úprav k tým pozemkom, ktoré ich vlastníci nepredali ich užívateľom.“
+  >
+  > „Otázku platnosti Hospodárskej zmluvy ale neboli správne orgány pri rozhodovaní o schvaľovaní vykonania projektu pozemkových úprav podľa § 16 ods. 1 zákona č. 64/1997 Z. z. oprávnené posudzovať. Táto otázka mohla mať totiž relevanciu len vo vzťahu k posudzovaniu otázky legálnosti zriadenia záhradkovej osady, ktorá je však predmetom posudzovania v rámci prvej etapy záhradkových pozemkových úprav (porovnaj rozsudok Najvyššieho správneho súdu Slovenskej republiky sp. zn. 2Sžrk/5/2019 z 27.10.2021 publikovaný ZNSS č. 10/2022).“
 
 ### § 17
 
@@ -340,6 +393,11 @@ Odseky 5 a 6 rozdeľujú náklady. Užívatelia hradia len geometrický plán po
 
 Odsek 7 je časovo najvýznamnejším pravidlom: návrhy na začatie konania bolo možné podať do 31. decembra 2008; na neskoršie návrhy sa neprihliada. Ide o prepadnú lehotu. Ku dňu, ku ktorému sa komentár vzťahuje, je preto tretia časť zákona aplikovateľná len na konania začaté včas, najmä na konania dokončované podľa prechodných ustanovení (§ 18a až § 18c). Druhá časť (nájom podľa § 3 až § 5) však touto lehotou dotknutá nie je.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Svk/23/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 30. 5. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Svk-23-2022.md)
+  > „Zákonodarca pritom dal účastníkom konania možnosť zvrátiť obsah úvodných podkladov a teda namietať aj znalecký posudok vyhotovený za účelom určenia výšky náhrady za pozemky ako aj samotnú výšku. Za týmto účelom im ďalej poskytol možnosť hájiť svoje záujmy podaním odvolania voči rozhodnutiu, ktorým ich námietkam nebolo vyhovené. Zároveň boli oprávnení využiť aj inštitút mimoriadnych opravných prostriedkov podľa § 18 ods. 2 zákona č. 64/1997 Z. z. v spojení s § 62 a nasl. zákona č. 71/1967 Zb. o správnom konaní (správny poriadok).“
+
 ### § 18a
 
 **Znenie predpisu:**
@@ -387,6 +445,13 @@ Odsek 3 upravuje pokračovanie konania. Text odkazuje na nezastavenie konania �
 V konsolidovanom znení sú odseky ustanovenia zapísané v jednom odstavci; ich číslovanie (1) až (3) je však zreteľné a pri citovaní treba vychádzať z neho.
 
 Príklad: V konaní začatom v roku 2007 nebolo do 31. marca 2011 schválené vykonanie projektu. Nový posudok zvýši náhradu na dvojnásobok. Užívatelia s 55 % výmery vezmú návrh späť, úrad konanie zastaví a určí fondu lehotu na vrátenie súm, ktoré užívatelia už zaplatili.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Sžr/124/2014](https://obcan.justice.sk/content/public/item/4ca0a019-0426-4886-9837-3890751b91cf) — 28. 10. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sžr-124-2014.md)
+  > „Zákon č. 64/1997 Z. z. za účelom zabezpečenia, aby vlastníci pozemkov nachádzajúcich sa v záhradkových osadách dostali za tieto pozemky náhradu, ktorá zodpovedá ich trhovej cene ku dňu prevodu, stanovil, že výška náhrady sa určí na základe znaleckého hodnotenia vykonaného podľa osobitného predpisu, ktorým je vyhláška č. 492/2004 Z. z. o stanovení všeobecnej hodnoty majetku. … Zákon a ani vyhláška č. 492/2004 Z. z. neobsahujú žiadne ustanovenie, ktoré by umožňovalo korigovať ohodnotenie pozemkov tým, že sa nebudú ohodnocovať podľa ich stavu ku dňu prevodu, ale podľa stavu infraštruktúry k týmto pozemkom ku dňu vzniku záhradkovej osady.“
+- *NSS SR* [5Svk/21/2021](https://obcan.justice.sk/content/public/item/520793be-3d07-4519-bbc3-ba7bf921731d) — 30. 11. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Svk-21-2021.md)
+  > „Cit. ustanovenie teda pre správny orgán ustanovuje poučovaniu povinnosť vo vzťahu k späťvzatiu návrhu na začatie konania vo vzťahu k užívateľom pozemkov a teda námietka sťažovateľky ako vlastníčky pozemku ohľadom nedostatkov poučenia nenachádza oporu v cit. ustanovení ani v iných ustanoveniach zákona č. 64/1997 Z. z. Postup príslušného správneho orgánu preto nemožno považovať za nezákonný.“
 
 ### Čl. II
 
