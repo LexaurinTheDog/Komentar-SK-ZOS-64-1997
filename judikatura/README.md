@@ -9,7 +9,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 15 rozhodnutí,
 | NS SR | [10Sžr/124/2014](NS-SR-10Sžr-124-2014.md) | 28. 10. 2015 | rozsudok | § 18c | [NS-SR-10Sžr-124-2014.md](NS-SR-10Sžr-124-2014.md) |
 | NS SR | [1Sžr/126/2012](NS-SR-1Sžr-126-2012.md) | 16. 7. 2013 | rozsudok | § 1 | [NS-SR-1Sžr-126-2012.md](NS-SR-1Sžr-126-2012.md) |
 | NS SR | [1Sžr/40/2013](NS-SR-1Sžr-40-2013.md) | 10. 6. 2014 | rozsudok | § 6 | [NS-SR-1Sžr-40-2013.md](NS-SR-1Sžr-40-2013.md) |
-| NS SR | [1Sžr/76/2012](NS-SR-1Sžr-76-2012.md) | 13. 11. 2012 | uznesenie | § 15 | [NS-SR-1Sžr-76-2012.md](NS-SR-1Sžr-76-2012.md) |
+| NS SR · **zrušené** [I. ÚS 210/2013](https://www.ustavnysud.sk/docDownload/f687cfb6-aa12-4a8f-89fb-b812543ecde1) | [1Sžr/76/2012](NS-SR-1Sžr-76-2012.md) | 13. 11. 2012 | uznesenie | § 15 | [NS-SR-1Sžr-76-2012.md](NS-SR-1Sžr-76-2012.md) |
 | NS SR | [1Sžr/92/2014](NS-SR-1Sžr-92-2014.md) | 1. 12. 2016 | rozsudok | § 9 | [NS-SR-1Sžr-92-2014.md](NS-SR-1Sžr-92-2014.md) |
 | NS SR | [1Sžrk/12/2018](NS-SR-1Sžrk-12-2018.md) | 25. 8. 2020 | rozsudok | § 7; § 3 | [NS-SR-1Sžrk-12-2018.md](NS-SR-1Sžrk-12-2018.md) |
 | NS SR | [5Sžr/86/2016](NS-SR-5Sžr-86-2016.md) | 28. 3. 2017 | rozsudok | § 2 | [NS-SR-5Sžr-86-2016.md](NS-SR-5Sžr-86-2016.md) |
