@@ -72,6 +72,7 @@ Vyťažených bolo 18 judikatúrnych téz z 15 miestnych rozhodnutí.
 ### [§ 15](02-tretia-cast-konanie-a-zaverecne-clanky.md)
 
 - *NS SR* [1Sžr/76/2012](judikatura/NS-SR-1Sžr-76-2012.md) ([plný text](https://obcan.justice.sk/content/public/item/5370dd8f-9ad8-43eb-908c-6b26889fa821)) — 13. 11. 2012, uznesenie, citovaná pasáž
+  **Zrušené rozhodnutie.** ÚS SR nálezom [I. ÚS 210/2013](https://www.ustavnysud.sk/docDownload/f687cfb6-aa12-4a8f-89fb-b812543ecde1) zo dňa 7. augusta 2013 (výrok 2) zrušil citované rozhodnutie a vec vrátil najvyššiemu súdu.
   > „Ustanovenia § 15-17 zákon č. 64/1997 Z.z., upravujú dve etapy vykonania projektu pozemkových úprav. Obvodný pozemkový úrad v zmysle uvedených ustanovení vydáva 2 rôzne rozhodnutia, a to rozhodnutie o vykonaní projektu pozemkových úprav … a rozhodnutie o schválení vykonania projektu pozemkových úprav (§ 16 ods. 1 zákona č. 64/1997 Z.z.). Zmeny v katastri nehnuteľností sa vykonávajú až na základe rozhodnutia ktorým sa schváli vykonanie projektu. Až týmto rozhodnutím môžu byť žalobcovia na svojich právach dotknutí.“
 
 ### [§ 16](02-tretia-cast-konanie-a-zaverecne-clanky.md)
